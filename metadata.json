@@ -1,0 +1,6 @@
+{
+  "name": "Maqbool Memorial Hospital",
+  "description": "High-converting official website and appointment portal for Maqbool Memorial (MM) Hospital in Palhalan, Pattan, Jammu & Kashmir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
